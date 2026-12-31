@@ -1,9 +1,6 @@
 name: Purge Docker CI cache
 
-on:
-  schedule:
-    - cron: 20 4 * * 1,4
-
+on: workflow_dispatch
 env:
   BASE_BRANCH: master
   IMAGE_NAME: auto-gpt
