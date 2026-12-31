@@ -1,15 +1,6 @@
 name: Docker Release
 
-on:
-  release:
-    types: [ published, edited ]
-
-  workflow_dispatch:
-    inputs:
-      no_cache:
-        type: boolean
-        description: 'Build from scratch, without using cached layers'
-
+on: workflow_dispatch
 env:
   IMAGE_NAME: auto-gpt
   DEPLOY_IMAGE_NAME: ${{ secrets.DOCKER_USER }}/auto-gpt
